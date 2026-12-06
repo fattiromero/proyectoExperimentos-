@@ -1,0 +1,13 @@
+Algoritmo,Comparación (vs Sin escalar),Δ F1 Media,Δ F1 Mediana,r biserial,p-Holm,¿Mejora significativa?
+SVM,StandardScaler vs Sin escalar,0.1593,0.123,0.9373,4.6347e-11,Sí (*)
+SVM,RobustScaler vs Sin escalar,0.1002,0.0621,0.8197,7.6671e-07,Sí (*)
+SVM,PowerTransformer vs Sin escalar,0.1611,0.11,0.9137,2.0414e-10,Sí (*)
+KNN,StandardScaler vs Sin escalar,0.0589,0.0459,0.7741,7.9491e-07,Sí (*)
+KNN,RobustScaler vs Sin escalar,0.0421,0.0462,0.6596,2.0811e-05,Sí (*)
+KNN,PowerTransformer vs Sin escalar,0.0644,0.0354,0.7522,1.3567e-06,Sí (*)
+GaussianNB,StandardScaler vs Sin escalar,-0.0187,0.0,0.7931,0.0007,Empeora (*)
+GaussianNB,RobustScaler vs Sin escalar,0.0018,0.0,0.0296,0.8913,Sin cambio sig.
+GaussianNB,PowerTransformer vs Sin escalar,-0.0257,-0.021,0.4369,0.0131,Empeora (*)
+Random Forest,StandardScaler vs Sin escalar,0.0003,0.0,0.0514,1.0000,Sin cambio sig.
+Random Forest,RobustScaler vs Sin escalar,-0.0001,0.0,0.0303,1.0000,Sin cambio sig.
+Random Forest,PowerTransformer vs Sin escalar,0.0026,0.0,0.2137,0.6827,Sin cambio sig.

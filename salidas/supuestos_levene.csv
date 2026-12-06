@@ -1,0 +1,3 @@
+Factor,Grupos comparados,Estadístico Levene (W),p-valor (fmt),¿Homocedástico? (α=0.05)
+Algoritmo (StandardScaler),4,4.1004,0.0075,No (Heterocedasticidad)
+Preprocesamiento (Global),4,0.0322,0.9922,Sí (Varianzas homogéneas)

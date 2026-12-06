@@ -1,0 +1,5 @@
+Algoritmo,Friedman χ²,p-valor,Kendall W,Sensibilidad,Mejor Preprocesamiento,Peor Preprocesamiento,Brecha Máx (Δ F1)
+SVM,60.2475,5.2044e-13,0.4016,Alta (p < 0.05),PowerTransformer (0.6900),Sin escalar (0.5289),0.1611
+KNN,32.2952,4.5349e-07,0.2153,Alta (p < 0.05),PowerTransformer (0.6882),Sin escalar (0.6238),0.0644
+GaussianNB,19.1823,0.0003,0.1279,Alta (p < 0.05),RobustScaler (0.6255),PowerTransformer (0.5980),0.0275
+Random Forest,1.3976,0.7061,0.0093,Invariante (p ≥ 0.05),PowerTransformer (0.7288),RobustScaler (0.7261),0.0027

@@ -1,0 +1,5 @@
+Posición,Preprocesamiento,Ranking Promedio,DE Ranking,F1 Media (μ),F1 Mediana
+1,StandardScaler,1.86,0.8084,0.6756,0.6904
+2,PowerTransformer,2.14,1.1608,0.6763,0.6955
+3,RobustScaler,2.68,0.6207,0.6617,0.6454
+4,Sin escalar,3.32,1.2027,0.6257,0.5964

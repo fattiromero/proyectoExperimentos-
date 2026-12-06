@@ -1,0 +1,7 @@
+Preprocesamiento A,Preprocesamiento B,Δ Media (A - B),Δ Mediana (A - B),Estadístico W,p-valor crudo,r biserial rangos,Magnitud efecto,p-valor Holm,Significativo (α=0.05),p-crudo (fmt),p-Holm (fmt)
+Sin escalar,StandardScaler,-0.05,-0.0542,128.0,8.403119267086367e-08,0.7992,Grande,5.04187156025182e-07,Sí (*),8.4031e-08,5.0419e-07
+Sin escalar,RobustScaler,-0.036,-0.0384,170.0,1.4543591948523726e-06,0.7333,Grande,7.271795974261863e-06,Sí (*),1.4544e-06,7.2718e-06
+Sin escalar,PowerTransformer,-0.0506,-0.0487,185.0,3.586156610779767e-06,0.7098,Grande,1.4344626443119068e-05,Sí (*),3.5862e-06,1.4345e-05
+StandardScaler,RobustScaler,0.0139,0.01,203.0,9.898605478397826e-06,0.6816,Grande,2.969581643519348e-05,Sí (*),9.8986e-06,2.9696e-05
+RobustScaler,PowerTransformer,-0.0146,-0.0122,301.0,0.0008806696990912855,0.5278,Grande,0.001761339398182571,Sí (*),0.0009,0.0018
+StandardScaler,PowerTransformer,-0.0007,0.0012,628.0,0.9313837099567692,0.0149,Despreciable,0.9313837099567692,No,0.9314,0.9314
